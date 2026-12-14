@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #073b4c; font-family: Georgia, 'Times New Roman', serif; }
+#shell { width: 1280px; margin: 0 auto; }
+#board { display: block; width: 1280px; height: 480px; background: #fdf6e3; cursor: pointer; }
+#help { color: #caf0f8; text-align: center; padding: 6px; font-size: 14px; }
+canvas { image-rendering: auto; }
